@@ -2,7 +2,7 @@
 
 [← All resources](README.md) · [Suggest an entry](https://github.com/LambdaHumanoid/Awesome-UMI/issues/new/choose) · [Contribution guide](CONTRIBUTING.md#add-a-paper-or-technical-blog)
 
-[Two-Finger Grippers](#two-finger-grippers) · [Dexterous Hands](#dexterous-hands) · [Whole-Body Manipulation](#whole-body-manipulation)
+[Two-Finger Grippers](#two-finger-grippers) · [Dexterous Hands](#dexterous-hands) · [Whole-Body Manipulation](#whole-body-manipulation) · [Pre-UMI Works](#pre-umi-works)
 
 <details>
 <summary>Research topics</summary>
@@ -98,9 +98,6 @@
 | **Robot Utility Models** (2024) — Trains reusable manipulation skills on handheld demonstrations from multiple homes and tests them in unseen environments. | ![Generalization] | [Paper](https://arxiv.org/abs/2409.05865)<br>[Project](https://robotutilitymodels.com/)<br>[Code](https://github.com/haritheja-e/robot-utility-models) |
 | **ManiWAV** (2024) — Records sound at the gripper so a policy can hear contact events that are hard to see. | ![Audio-Visual Learning] | [Paper](https://arxiv.org/abs/2406.19464)<br>[Project](https://maniwav.github.io/)<br>[Code](https://github.com/real-stanford/maniwav) |
 | **Universal Manipulation Interface (UMI)** (2024) — Transfers handheld gripper demonstrations to robots using relative actions and latency matching. | ![Imitation Learning] | [Paper](https://arxiv.org/abs/2402.10329)<br>[Project](https://umi-gripper.github.io/)<br>[Code](https://github.com/real-stanford/universal_manipulation_interface)<br>[Data](https://real.stanford.edu/umi/data/zarr_datasets/) |
-| **Dobb·E** (2023) — Pairs an iPhone with a reacher to collect demonstrations in homes and adapt a robot to new tasks. | ![Imitation Learning] | [Paper](https://arxiv.org/abs/2311.16098)<br>[Project](https://dobb-e.com/)<br>[Code](https://github.com/notmahi/dobb-e) |
-| **Visual Imitation Made Easy** (2020) — Uses the same reacher on the human and robot sides and extracts actions from demonstration videos. | ![Imitation Learning] | [Paper](https://arxiv.org/abs/2008.04899) |
-| **Grasping in the Wild** (2019) — Learns closed-loop 6-DoF grasps from demonstrations recorded with a low-cost handheld device. | ![Grasping] | [Paper](https://arxiv.org/abs/1912.04344) |
 
 ## Dexterous Hands
 
@@ -152,6 +149,16 @@
 | **EgoMI** (2025) — Retargets synchronized head and hand trajectories and uses visual memory as the viewpoint changes. | ![Active Perception]<br>![Motion Retargeting] | [Paper](https://arxiv.org/abs/2511.00153)<br>[Project](https://egocentric-manipulation-interface.github.io/) |
 | **UMI-on-Air** (2025) — Adapts policies learned from handheld UMI demonstrations to the motion constraints of a flying manipulator. | ![Aerial Manipulation] | [Paper](https://arxiv.org/abs/2510.02614)<br>[Project](https://umi-on-air.github.io/)<br>[Code](https://github.com/LeCAR-Lab/UMI-on-Air) |
 | **UMI on Legs** (2024) — Uses a whole-body controller to track a UMI policy’s end-effector targets on a quadruped. | ![Mobile Manipulation]<br>![Whole-Body Control] | [Paper](https://arxiv.org/abs/2407.10353)<br>[Project](https://umi-on-legs.github.io/)<br>[Code](https://github.com/real-stanford/umi-on-legs) |
+
+## Pre-UMI Works
+
+These handheld teaching tools predate [UMI (2024)](https://arxiv.org/abs/2402.10329). [Section II-C of the UMI paper](https://arxiv.org/html/2402.10329v1#S2.SS3) discusses the challenge of tracking gripper motion accurately enough for dynamic and bimanual tasks.
+
+| Work | Research topics | Links |
+| --- | --- | --- |
+| **Dobb·E** (2023) — Pairs an iPhone with a reacher to collect demonstrations in homes and adapt a robot to new tasks. | ![Imitation Learning] | [Paper](https://arxiv.org/abs/2311.16098)<br>[Project](https://dobb-e.com/)<br>[Code](https://github.com/notmahi/dobb-e) |
+| **Visual Imitation Made Easy** (2020) — Uses the same reacher on the human and robot sides and extracts actions from demonstration videos. | ![Imitation Learning] | [Paper](https://arxiv.org/abs/2008.04899) |
+| **Grasping in the Wild** (2019) — Learns closed-loop 6-DoF grasps from demonstrations recorded with a low-cost handheld device. | ![Grasping] | [Paper](https://arxiv.org/abs/1912.04344) |
 
 [Localization]: https://img.shields.io/badge/Localization-1D659D
 [Benchmarking]: https://img.shields.io/badge/Benchmarking-546576

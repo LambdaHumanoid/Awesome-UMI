@@ -16,7 +16,7 @@ Add one row per work to [PAPERS.md](PAPERS.md), newest year first within its sec
 | **Work name** (YYYY) — Main contribution | ![Localization]<br>![Benchmarking] | [Paper](paper-url) · [Blog](blog-url)<br>[Project](project-url) · [Code](code-url) · [Data](data-url) |
 ```
 
-- **Section** — Use Two-Finger Grippers or Dexterous Hands according to the end effector. Choose Whole-Body Manipulation when coordinating the hands with the torso, legs, or mobile base is central to the work.
+- **Section** — Use Two-Finger Grippers or Dexterous Hands according to the end effector. Choose Whole-Body Manipulation when coordinating the hands with the torso, legs, or mobile base is central to the work. Use Pre-UMI Works for earlier handheld teaching tools that preceded UMI in February 2024.
 - **Topics** — Choose one or two established terms from the work or the robotics literature, such as `Human-in-the-Loop`, `Behavior Cloning`, or `Motion Retargeting`. Reserve algorithm names such as `DAgger` for methods the work actually uses. Explain the specific contribution in the Work column.
 - **Sources** — Link the original `Paper` or `Blog`. If the team releases both, keep both links in the same row. Use one paper link for preprint and published versions.
 - **Resources** — Include available project, code, and data links. Omit unavailable links.

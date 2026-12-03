@@ -8,9 +8,20 @@
 
 </div>
 
+## Papers & Technical Blogs
+
+Compare human demonstrations (top) with robot rollouts (bottom). Images link to demos, names to papers.
+
+| [Two-Finger Grippers](PAPERS.md#two-finger-grippers) | [Dexterous Hands](PAPERS.md#dexterous-hands) | [Whole-Body Manipulation](PAPERS.md#whole-body-manipulation) |
+| :---: | :---: | :---: |
+| [<img src="assets/gallery/umi-live-demo.jpg" width="280" alt="A person holds two UMI-Live grippers over a matchbox">](https://umi-live.github.io/) | [<img src="assets/gallery/dexport-demo.jpg" width="280" alt="A person guides the DexPort hand to place objects on a plate">](https://amberxie88.github.io/dexport/) | [<img src="assets/gallery/pixel-umi-demo.jpg" width="280" alt="A person demonstrates handling a tennis ball canister with Pixel-UMI">](https://pixel-robot.com/pixel-umi/) |
+| [<img src="assets/gallery/umi-live-robot.jpg" width="280" alt="Robot grippers manipulate the match and box">](https://umi-live.github.io/) | [<img src="assets/gallery/dexport-robot.jpg" width="280" alt="The robot hand places an object on the plate">](https://amberxie88.github.io/dexport/) | [<img src="assets/gallery/pixel-umi-robot.jpg" width="280" alt="The Pixel robot reaches for the canister">](https://pixel-robot.com/pixel-umi/) |
+| **[UMI-Live](https://arxiv.org/abs/2610.39385)** | **[DexPort](https://arxiv.org/abs/2610.32969)** | **[Pixel-UMI](https://arxiv.org/abs/2611.03647)** |
+
+[Browse all papers and technical blogs](PAPERS.md) · [Original UMI paper](https://arxiv.org/abs/2402.10329) · [Pre-UMI works](PAPERS.md#pre-umi-works)
+
 ## Contents
 
-- [Papers & Technical Blogs](#papers--technical-blogs)
 - [Hardware & Data Collection](#hardware--data-collection)
 - [Datasets & Checkpoints](#datasets--checkpoints)
 - [Implementations](#implementations)
@@ -18,12 +29,6 @@
 - [Learning Resources](#learning-resources)
   - [Related reading](#related-reading)
 - [Credits](#credits)
-
-## Papers & Technical Blogs
-
-[Browse all papers and technical blogs](PAPERS.md) by hardware, with research topics and links to available code and data.
-
-[Two-Finger Grippers](PAPERS.md#two-finger-grippers) · [Dexterous Hands](PAPERS.md#dexterous-hands) · [Whole-Body Manipulation](PAPERS.md#whole-body-manipulation)
 
 ## Hardware & Data Collection
 
@@ -72,5 +77,7 @@
 - [ForceMimic](https://arxiv.org/abs/2410.07554) — Records tool motion and contact forces for hybrid force and position control in vegetable peeling.
 
 ## Credits
+
+Gallery images come from the [UMI-Live](https://umi-live.github.io/), [DexPort](https://amberxie88.github.io/dexport/) and [Pixel-UMI](https://pixel-robot.com/pixel-umi/) teams. The DexPort frames are from the [collection video](https://amberxie88.github.io/dexport/videos/intro.mp4#t=54) and [robot rollout](https://amberxie88.github.io/dexport/videos/rhpnp_ours.mp4#t=10.25).
 
 Maintained by [LambdaHumanoid](https://github.com/LambdaHumanoid). Thanks to the [UMI team](https://umi-gripper.github.io/) for the original hardware, software, and data. The collection follows the layout of [Awesome 3D Gaussian Splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting).
