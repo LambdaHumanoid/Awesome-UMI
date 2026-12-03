@@ -1,12 +1,12 @@
-name: Suggest a paper or resource
-description: Share a UMI paper, dataset, implementation, tool, or guide.
+name: Suggest a paper, technical blog, or resource
+description: Share UMI research, engineering work, or learning resources.
 body:
   - type: dropdown
     id: category
     attributes:
       label: Category
       options:
-        - Paper
+        - Papers & Technical Blogs
         - Hardware & Data Collection
         - Datasets & Checkpoints
         - Implementations
@@ -17,7 +17,8 @@ body:
   - type: input
     id: source
     attributes:
-      label: Primary source
+      label: Primary source URL
+      description: A paper, a technical blog post from the team, or the original resource.
       placeholder: https://
     validations:
       required: true
@@ -25,6 +26,6 @@ body:
     id: relevance
     attributes:
       label: How does this relate to UMI?
-      description: Include any additional links to the project, code, or data.
+      description: For research, mention the hardware and main method. Include any companion paper, blog, project, code, or data links.
     validations:
       required: true

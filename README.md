@@ -4,13 +4,13 @@
 
   A curated collection of resources for the Universal Manipulation Interface (UMI) and related approaches to teaching robots from human demonstrations.
 
-  [**Browse Papers**](PAPERS.md) | [**UMI Project**](https://umi-gripper.github.io/) | [**Contribute**](CONTRIBUTING.md) | [**LambdaHumanoid**](https://github.com/LambdaHumanoid)
+  [**Papers & Technical Blogs**](PAPERS.md) | [**UMI Project**](https://umi-gripper.github.io/) | [**Contribute**](CONTRIBUTING.md) | [**LambdaHumanoid**](https://github.com/LambdaHumanoid)
 
 </div>
 
 ## Contents
 
-- [Papers](#papers)
+- [Papers & Technical Blogs](#papers--technical-blogs)
 - [Hardware & Data Collection](#hardware--data-collection)
 - [Datasets & Checkpoints](#datasets--checkpoints)
 - [Implementations](#implementations)
@@ -18,9 +18,9 @@
 - [Learning Resources](#learning-resources)
 - [Credits](#credits)
 
-## Papers
+## Papers & Technical Blogs
 
-[Paper list](PAPERS.md) · [Suggest a paper](https://github.com/LambdaHumanoid/Awesome-UMI/issues/new/choose)
+[Two-Finger Grippers](PAPERS.md#two-finger-grippers) · [Dexterous Hands](PAPERS.md#dexterous-hands) · [Whole-Body Manipulation](PAPERS.md#whole-body-manipulation)
 
 ## Hardware & Data Collection
 
