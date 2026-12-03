@@ -16,21 +16,33 @@
 - [Implementations](#implementations)
 - [Tools & Utilities](#tools--utilities)
 - [Learning Resources](#learning-resources)
+  - [Related reading](#related-reading)
 - [Credits](#credits)
 
 ## Papers & Technical Blogs
+
+[Browse all papers and technical blogs](PAPERS.md) by hardware, with research topics and links to available code and data.
 
 [Two-Finger Grippers](PAPERS.md#two-finger-grippers) · [Dexterous Hands](PAPERS.md#dexterous-hands) · [Whole-Body Manipulation](PAPERS.md#whole-body-manipulation)
 
 ## Hardware & Data Collection
 
 - [UMI build and collection guides](https://umi-gripper.github.io/#four) — Hardware plans, 3D printing and assembly videos, and instructions for recording demonstrations.
+- [Aero UMI](https://chestnut.bot/aero-umi.html) — Matches Aero Hand joint geometry and synchronizes finger motion with tactile measurements.
+- [TriMI](https://trimi-hand.github.io/) — A four-finger interface for direct demonstration, haptic teleoperation and robot execution.
+- [NVIDIA GEAR UMI](https://research.nvidia.com/labs/gear/hardware-prototypes/GEAR_UMI/hardware.html) — Build a two-finger recorder with the parts list, printed components and assembly guide.
+- [NVIDIA GEAR DexUMI](https://research.nvidia.com/labs/gear/hardware-prototypes/GEAR_DexUMI/index.html) — Build and calibrate a wearable interface for dexterous hands.
+- [Sunday Skill Capture Glove](https://www.sunday.ai/technology) — See how the glove and Memo’s hand share sensing and contact geometry.
+- [Orbbec Robot-Free Data Collection](https://www.orbbec.com/robot-free-data-collection/) — Compare head-mounted, wrist-mounted and handheld recording hardware.
+- [WAKE UMI Gripper](https://wake.inc/blog/wake-umi-gripper-robot-data-collection/) — Vendor overview of the gripper, camera options and calibration package.
 
 ## Datasets & Checkpoints
 
 - [Example recording session](https://real.stanford.edu/umi/data/example_demo_session/) — Raw inputs for the UMI processing pipeline.
 - [Processed datasets](https://real.stanford.edu/umi/data/zarr_datasets/) — Training data in Zarr format.
 - [Pretrained models](https://real.stanford.edu/umi/data/pretrained_models/) — Policy checkpoints for deployment.
+- [UMI for Excavators](https://huggingface.co/datasets/amichaelyu/umi-excavator) — Bucket-camera video and IMU recordings from a tabletop excavator. Joint labels are reconstructed and unvalidated.
+- [UMI Robot Dataset Community](https://umi-data.github.io/) — A registry of UMI datasets and a guide to raw and processed recording formats.
 
 ## Implementations
 
@@ -40,12 +52,24 @@
 
 - [UMI SLAM pipeline](https://github.com/real-stanford/universal_manipulation_interface/tree/main/scripts_slam_pipeline) — Calibrate cameras, recover gripper trajectories, and build replay buffers.
 - [ORB-SLAM3 for UMI](https://github.com/cheng-chi/ORB_SLAM3) — The SLAM fork used by the reference pipeline.
+- [Specialist](https://github.com/specialist-ai/specialist) — Fuse dual-fisheye video, IMU measurements and AprilTag observations into metric gripper trajectories.
 
 ## Learning Resources
 
 - [Process a demonstration](https://github.com/real-stanford/universal_manipulation_interface#running-umi-slam-pipeline) — Follow the example session from video to training data.
 - [Train a diffusion policy](https://github.com/real-stanford/universal_manipulation_interface#training-diffusion-policy) — Run training on a single GPU or multiple GPUs.
 - [Deploy on a robot](https://github.com/real-stanford/universal_manipulation_interface#-real-world-deployment) — Set up a robot and reproduce the cup arrangement task.
+- [Training with UMI data in LeRobot](https://huggingface.co/blog/zfff/umi-lerobot) — Prepare UMI demonstrations and train policies with LeRobot.
+- [UMI Pipeline and Residual SLAM](https://dzhange.github.io/projects/umi-capture) — A developer’s account of recovering gripper trajectories and correcting tracking errors.
+
+### Related reading
+
+- [SwapBot In The Wild](https://arxiv.org/abs/2612.00125) — Extends handheld recording to rigid and articulated utensils with synchronized images, motion and touch.
+- [Head2Wrist](https://teamrobi.github.io/projects/head2wrist/) — Synthesizes robot wrist views from head-camera demonstrations and tracked hands for policy training.
+- [Dyna-2](https://www.dyna.co/dyna-2) — Measures scaling on held-out human video and transfer to robots with parallel jaws and dexterous hands.
+- [Generalist GEN-1](https://generalistai.com/blog/gen-1) — Tests how a model pretrained on wearable human data transfers to robot skills with limited robot data.
+- [Generalist GEN-0](https://generalistai.com/blog/gen-0) — Describes how Generalist compares data collection strategies during large-scale pretraining.
+- [ForceMimic](https://arxiv.org/abs/2410.07554) — Records tool motion and contact forces for hybrid force and position control in vegetable peeling.
 
 ## Credits
 
