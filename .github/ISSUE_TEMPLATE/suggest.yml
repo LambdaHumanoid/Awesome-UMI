@@ -1,0 +1,30 @@
+name: Suggest a paper or resource
+description: Share a UMI paper, dataset, implementation, tool, or guide.
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Paper
+        - Hardware & Data Collection
+        - Datasets & Checkpoints
+        - Implementations
+        - Tools & Utilities
+        - Learning Resources
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: How does this relate to UMI?
+      description: Include any additional links to the project, code, or data.
+    validations:
+      required: true
