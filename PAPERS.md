@@ -49,6 +49,7 @@
 | **PolyUMI** (2026) — Records vision, touch and audio together and tests their use in robot manipulation. | ![Sensor Fusion]<br>![Data Collection] | [Paper](https://arxiv.org/abs/2609.29760)<br>[Project](https://polyumi-vista.github.io/)<br>[Code](https://github.com/polyumi/PolyUMI-platform) |
 | **HIL-UMI** (2026) — Collects more demonstrations when policy and human trajectories disagree, then uses advantage-conditioned behavior cloning. | ![Human-in-the-Loop]<br>![Behavior Cloning] | [Paper](https://arxiv.org/abs/2609.20659)<br>[Project](https://hil-umi.github.io/) |
 | **UMI-Bridge** (2026) — Uses action labels from UMI as a bridge between human videos and robot demonstrations. | ![Representation Learning] | [Paper](https://arxiv.org/abs/2609.18232)<br>[Project](https://umi-bridge.github.io/) |
+| **XR-2** (2026) — Combines handheld UMI garment demonstrations with robot teleoperation data and studies how performance scales with expert demonstrations and DAgger corrections. | ![Scaling Laws]<br>![Human-in-the-Loop] | [Paper](https://arxiv.org/abs/2609.03591)<br>[Data](https://huggingface.co/datasets/challenge-2026/challenge_data) |
 | **Koala Gripper** (2026) — Pairs handheld and motorized grippers to study how mechanics and sensing affect demonstration transfer. | ![Gripper Design] | [Paper](https://arxiv.org/abs/2608.20546)<br>[Blog](https://rai-inst.com/resources/blog/handheld-robotic-data-collection/) |
 | **Generalist GEN-1.5** (2026) — Prompts a robot with a demonstration recorded on handheld grippers or on the robot itself. | ![In-Context Learning] | [Blog](https://generalistai.com/blog/gen-1.5) |
 | **HiFi-UMI** (2026) — Combines head-mounted stereo tracking and hardware synchronization to recover relative gripper poses in a common frame. | ![SLAM]<br>![Bimanual Manipulation] | [Paper](https://arxiv.org/abs/2607.25895)<br>[Project](https://cloud.simpleai.tech/simple-world-lab/hifi-umi/) |
@@ -103,6 +104,7 @@
 
 | Work | Research topics | Links |
 | --- | --- | --- |
+| **EXOperation** (2026) — Operators wear the robot hand and guide a gravity-compensated arm, recording 11 finger and seven arm joint angles for direct replay. | ![Data Collection]<br>![Imitation Learning] | [Paper](https://arxiv.org/abs/2612.02910) |
 | **WinDEX** (2026) — Reconstructs metric 3D hand motion from egocentric stereo video for offline learning and live teleoperation. | ![Pose Estimation]<br>![Motion Capture] | [Paper](https://arxiv.org/abs/2611.21143)<br>[Project](https://fruitrabbit.github.io/WinDEX/) |
 | **Proception · Pro-0** (2026) — Uses touch to refine demonstrated hand poses before training an RGB-only policy for ProHand. | ![Tactile Sensing]<br>![Motion Retargeting] | [Blog](https://www.proception.ai/research/pro-0) |
 | **NVIDIA GR00T 2** (2026) — Evaluates transfer from DexUMI to a dexterous hand and from handheld UMI to a YAM robot. | ![Cross-Embodiment Learning] | [Whitepaper](https://research.nvidia.com/labs/gear/gr00t-2/) |
@@ -157,6 +159,7 @@ These handheld teaching tools predate [UMI (2024)](https://arxiv.org/abs/2402.10
 | Work | Research topics | Links |
 | --- | --- | --- |
 | **Dobb·E** (2023) — Pairs an iPhone with a reacher to collect demonstrations in homes and adapt a robot to new tasks. | ![Imitation Learning] | [Paper](https://arxiv.org/abs/2311.16098)<br>[Project](https://dobb-e.com/)<br>[Code](https://github.com/notmahi/dobb-e) |
+| **On Hand-Held Grippers and the Morphological Gap in Human Manipulation Demonstration** (2023) — Uses head-mounted video to compare how people perform the same tasks with bare hands and hand-operated parallel grippers. | ![Gripper Design]<br>![Data Collection] | [Paper](https://arxiv.org/abs/2311.01832) |
 | **Visual Imitation Made Easy** (2020) — Uses the same reacher on the human and robot sides and extracts actions from demonstration videos. | ![Imitation Learning] | [Paper](https://arxiv.org/abs/2008.04899) |
 | **Grasping in the Wild** (2019) — Learns closed-loop 6-DoF grasps from demonstrations recorded with a low-cost handheld device. | ![Grasping] | [Paper](https://arxiv.org/abs/1912.04344) |
 

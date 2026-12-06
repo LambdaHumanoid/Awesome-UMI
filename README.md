@@ -46,12 +46,16 @@ Compare human demonstrations (top) with robot rollouts (bottom). Images link to 
 - [Example recording session](https://real.stanford.edu/umi/data/example_demo_session/) — Raw inputs for the UMI processing pipeline.
 - [Processed datasets](https://real.stanford.edu/umi/data/zarr_datasets/) — Training data in Zarr format.
 - [Pretrained models](https://real.stanford.edu/umi/data/pretrained_models/) — Policy checkpoints for deployment.
+- [Orbbec UMI F-3](https://huggingface.co/datasets/Orbbec/UMI-Finger-V1) — Bimanual recordings with head and wrist video, IMU readings, gripper state and sensor calibration files.
+- [UFACTORY xArm6 UMI Teleop](https://huggingface.co/datasets/UFACTORY/xarm6_umi_datas) — 52 LeRobot episodes pairing fisheye video with Cartesian pose and gripper commands.
+- [Xense XTac-UMI G1](https://huggingface.co/datasets/Xense/xtac-umi-g1-pick-place-261201) — 100 pick-and-place episodes with stereo head video, two wrist views and four tactile streams.
 - [UMI for Excavators](https://huggingface.co/datasets/amichaelyu/umi-excavator) — Bucket-camera video and IMU recordings from a tabletop excavator. Joint labels are reconstructed and unvalidated.
 - [UMI Robot Dataset Community](https://umi-data.github.io/) — A registry of UMI datasets and a guide to raw and processed recording formats.
 
 ## Implementations
 
 - [Official UMI implementation](https://github.com/real-stanford/universal_manipulation_interface) — Process recordings, train a policy, and run it on a robot.
+- [UFACTORY LeRobot integration](https://github.com/xArm-Developer/lerobot_robot_ufactory) — Teleoperate an xArm6 with a UMI device and record demonstrations using the supplied LeRobot configuration.
 
 ## Tools & Utilities
 
