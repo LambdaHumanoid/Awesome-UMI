@@ -46,6 +46,9 @@ Compare human demonstrations (top) with robot rollouts (bottom). Images link to 
 - [Example recording session](https://real.stanford.edu/umi/data/example_demo_session/) — Raw inputs for the UMI processing pipeline.
 - [Processed datasets](https://real.stanford.edu/umi/data/zarr_datasets/) — Training data in Zarr format.
 - [Pretrained models](https://real.stanford.edu/umi/data/pretrained_models/) — Policy checkpoints for deployment.
+- [Intelligence Factory UMI Tactile Preview](https://huggingface.co/datasets/Intelligence-Factory/umi-tactile-preview) — 123 handheld demonstrations, including 115 with fingertip tactile readings. The 51 cable insertion episodes pair touch with audio.
+- [Starpilot Mobile UMI](https://huggingface.co/datasets/starpilot-ai/starpilot-mobile-umi-samples) — Three LeRobot examples with raw IMU streams, head and gripper trajectories, camera calibration and clock synchronization.
+- [Annotated UMI Towel Folding](https://huggingface.co/datasets/nishankgite/umi-towel-folding-annotated) — The November 28 release contains 592 trimmed bimanual segments with subtask annotations, split into 557 training and 35 validation segments.
 - [Orbbec UMI F-3](https://huggingface.co/datasets/Orbbec/UMI-Finger-V1) — Bimanual recordings with head and wrist video, IMU readings, gripper state and sensor calibration files.
 - [UFACTORY xArm6 UMI Teleop](https://huggingface.co/datasets/UFACTORY/xarm6_umi_datas) — 52 LeRobot episodes pairing fisheye video with Cartesian pose and gripper commands.
 - [Xense XTac-UMI G1](https://huggingface.co/datasets/Xense/xtac-umi-g1-pick-place-261201) — 100 pick-and-place episodes with stereo head video, two wrist views and four tactile streams.
