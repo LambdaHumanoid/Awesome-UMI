@@ -43,9 +43,26 @@ Compare human demonstrations (top) with robot rollouts (bottom). Images link to 
 
 ## Datasets & Checkpoints
 
-- [Example recording session](https://real.stanford.edu/umi/data/example_demo_session/) — Raw inputs for the UMI processing pipeline.
-- [Processed datasets](https://real.stanford.edu/umi/data/zarr_datasets/) — Training data in Zarr format.
-- [Pretrained models](https://real.stanford.edu/umi/data/pretrained_models/) — Policy checkpoints for deployment.
+### Large-scale datasets
+
+Sizes refer to released data. Some downloads require signing in and accepting the provider’s terms.
+
+| Dataset | Release size and contents |
+| --- | --- |
+| **Tencent Hy-Embodied-0.5-VLA**<br>[Hugging Face](https://huggingface.co/datasets/tencent/Hy-Embodied-0.5-VLA-Data) · [ModelScope](https://www.modelscope.cn/datasets/Tencent-HunYuan/Hy-Embodied-0.5-VLA-Data) | **2,163 h** — 250,304 bimanual episodes with optical motion capture, head and wrist views, stored in Lance. |
+| **HiFi-UMI-2K**<br>[Hugging Face](https://huggingface.co/datasets/simple-world-lab/HiFi-UMI-2K) · [ModelScope](https://www.modelscope.cn/datasets/simple-world-lab/HiFi-UMI-2K) | **2,000 h** — Six synchronized views, bimanual gripper trajectories and language annotations. |
+| **XenseRobotics TacVerse**<br>[Hugging Face](https://huggingface.co/datasets/TacVerse/TacVerse) · [ModelScope](https://www.modelscope.cn/datasets/XenseRobotics/TacVerse) | **1,400+ h** — 75,000+ bimanual episodes across 150+ tasks with four fingertip tactile streams. |
+| **Daimon-Infinity**<br>[Hugging Face](https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity) · [ModelScope](https://www.modelscope.cn/datasets/daimonrobotics/Daimon-Infinity) | **1,000 h** — First release, mostly DM-DataClaw tactile gripper recordings with a smaller DM-DataDex subset. |
+| **XR-2 UMI & PrimeUMI**<br>[Hugging Face](https://huggingface.co/datasets/challenge-2026/challenge_data/tree/main/official_data/umi_data) | **205 h** — 105 h of UMI and 100 h of PrimeUMI demonstrations in LeRobot v3 format. |
+| **GenRobot.AI UMI_100h**<br>[ModelScope](https://www.modelscope.cn/datasets/GenRobot.AI/UMI_100h) | **100 h (from the repository name)** — The dataset card provides no duration or task breakdown. |
+| **Soft Yubi 100h**<br>[Hugging Face](https://huggingface.co/datasets/LuteCorp/soft-yubi-100h) | **99.25 h** — 51,118 bimanual episodes collected with handheld soft grippers tracked by Meta Quest. |
+| **FastUMI-100K**<br>[Hugging Face](https://huggingface.co/datasets/IPEC-COMMUNITY/FastUMI_100k_lerobot) · [ModelScope mirror](https://modelscope.cn/datasets/RoboFlywheel/FastUMI-100K) | **100,000+ trajectories** — 54 tasks with wrist fisheye views and end-effector states. The Hugging Face release uses LeRobot. |
+| **FastUMI**<br>[Hugging Face](https://huggingface.co/datasets/IPEC-COMMUNITY/FastUMI-Data) | **10,000 samples** — Original FastUMI release covering 20 tasks. |
+| **FreeTacMan**<br>[Hugging Face](https://huggingface.co/datasets/OpenDriveLab/FreeTacMan) · [ModelScope](https://www.modelscope.cn/datasets/OpenDriveLab/FreeTacMan) | **10,000+ trajectories** — 50 tasks with paired visual and tactile images, tool poses and gripper widths. |
+
+### Task datasets and samples
+
+- [UMI-Live](https://huggingface.co/datasets/brandonyang/umi-live-dataset) — 3,255 bimanual episodes across three tasks in LeRobot v3 format.
 - [Intelligence Factory UMI Tactile Preview](https://huggingface.co/datasets/Intelligence-Factory/umi-tactile-preview) — 123 handheld demonstrations, including 115 with fingertip tactile readings. The 51 cable insertion episodes pair touch with audio.
 - [Starpilot Mobile UMI](https://huggingface.co/datasets/starpilot-ai/starpilot-mobile-umi-samples) — Three LeRobot examples with raw IMU streams, head and gripper trajectories, camera calibration and clock synchronization.
 - [Annotated UMI Towel Folding](https://huggingface.co/datasets/nishankgite/umi-towel-folding-annotated) — The November 28 release contains 592 trimmed bimanual segments with subtask annotations, split into 557 training and 35 validation segments.
@@ -53,6 +70,12 @@ Compare human demonstrations (top) with robot rollouts (bottom). Images link to 
 - [UFACTORY xArm6 UMI Teleop](https://huggingface.co/datasets/UFACTORY/xarm6_umi_datas) — 52 LeRobot episodes pairing fisheye video with Cartesian pose and gripper commands.
 - [Xense XTac-UMI G1](https://huggingface.co/datasets/Xense/xtac-umi-g1-pick-place-261207) — The December 7, 2026 release contains 100 pick-and-place episodes with stereo head video, two wrist views and four tactile streams.
 - [UMI for Excavators](https://huggingface.co/datasets/amichaelyu/umi-excavator) — Bucket-camera video and IMU recordings from a tabletop excavator. Joint labels are reconstructed and unvalidated. [Code](https://github.com/amichaelyu/excavator-umi) · [Checkpoints](https://huggingface.co/amichaelyu/umi-excavator)
+
+### Original UMI data and checkpoints
+
+- [Example recording session](https://real.stanford.edu/umi/data/example_demo_session/) — Raw inputs for the UMI processing pipeline.
+- [Processed datasets](https://real.stanford.edu/umi/data/zarr_datasets/) — Training data in Zarr format.
+- [Pretrained models](https://real.stanford.edu/umi/data/pretrained_models/) — Policy checkpoints for deployment.
 - [UMI Robot Dataset Community](https://umi-data.github.io/) — A registry of UMI datasets and a guide to raw and processed recording formats.
 
 ## Implementations
