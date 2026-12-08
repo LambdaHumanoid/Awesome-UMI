@@ -51,8 +51,8 @@ Compare human demonstrations (top) with robot rollouts (bottom). Images link to 
 - [Annotated UMI Towel Folding](https://huggingface.co/datasets/nishankgite/umi-towel-folding-annotated) — The November 28 release contains 592 trimmed bimanual segments with subtask annotations, split into 557 training and 35 validation segments.
 - [Orbbec UMI F-3](https://huggingface.co/datasets/Orbbec/UMI-Finger-V1) — Bimanual recordings with head and wrist video, IMU readings, gripper state and sensor calibration files.
 - [UFACTORY xArm6 UMI Teleop](https://huggingface.co/datasets/UFACTORY/xarm6_umi_datas) — 52 LeRobot episodes pairing fisheye video with Cartesian pose and gripper commands.
-- [Xense XTac-UMI G1](https://huggingface.co/datasets/Xense/xtac-umi-g1-pick-place-261201) — 100 pick-and-place episodes with stereo head video, two wrist views and four tactile streams.
-- [UMI for Excavators](https://huggingface.co/datasets/amichaelyu/umi-excavator) — Bucket-camera video and IMU recordings from a tabletop excavator. Joint labels are reconstructed and unvalidated.
+- [Xense XTac-UMI G1](https://huggingface.co/datasets/Xense/xtac-umi-g1-pick-place-261207) — The December 7, 2026 release contains 100 pick-and-place episodes with stereo head video, two wrist views and four tactile streams.
+- [UMI for Excavators](https://huggingface.co/datasets/amichaelyu/umi-excavator) — Bucket-camera video and IMU recordings from a tabletop excavator. Joint labels are reconstructed and unvalidated. [Code](https://github.com/amichaelyu/excavator-umi) · [Checkpoints](https://huggingface.co/amichaelyu/umi-excavator)
 - [UMI Robot Dataset Community](https://umi-data.github.io/) — A registry of UMI datasets and a guide to raw and processed recording formats.
 
 ## Implementations
