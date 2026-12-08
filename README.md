@@ -55,10 +55,19 @@ Sizes refer to released data. Some downloads require signing in and accepting th
 | **Daimon-Infinity**<br>[Hugging Face](https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity) · [ModelScope](https://www.modelscope.cn/datasets/daimonrobotics/Daimon-Infinity) | **1,000 h** — First release, mostly DM-DataClaw tactile gripper recordings with a smaller DM-DataDex subset. |
 | **XR-2 UMI & PrimeUMI**<br>[Hugging Face](https://huggingface.co/datasets/challenge-2026/challenge_data/tree/main/official_data/umi_data) | **205 h** — 105 h of UMI and 100 h of PrimeUMI demonstrations in LeRobot v3 format. |
 | **GenRobot.AI UMI_100h**<br>[ModelScope](https://www.modelscope.cn/datasets/GenRobot.AI/UMI_100h) | **100 h (from the repository name)** — The dataset card provides no duration or task breakdown. |
+| **Pantheon DiverseUMI**<br>[Hugging Face](https://huggingface.co/datasets/Pantheon-inc/DiverseUMI-sample100) | **99.6 h** — The 100 h sample contains 12,219 bimanual episodes with skill labels and success, failure or partial completion annotations. |
 | **Soft Yubi 100h**<br>[Hugging Face](https://huggingface.co/datasets/LuteCorp/soft-yubi-100h) | **99.25 h** — 51,118 bimanual episodes collected with handheld soft grippers tracked by Meta Quest. |
 | **FastUMI-100K**<br>[Hugging Face](https://huggingface.co/datasets/IPEC-COMMUNITY/FastUMI_100k_lerobot) · [ModelScope mirror](https://modelscope.cn/datasets/RoboFlywheel/FastUMI-100K) | **100,000+ trajectories** — 54 tasks with wrist fisheye views and end-effector states. The Hugging Face release uses LeRobot. |
+| **Data Scaling Laws**<br>[Hugging Face](https://huggingface.co/datasets/Fanqi-Lin/Processed-Task-Dataset) · [Raw video](https://huggingface.co/datasets/Fanqi-Lin/GoPro-Raw-Videos) | **24,098 demonstrations** — Sum of the six released `count.txt` files across four tasks with varying objects and environments. |
+| **UMI-Benchmark-v1**<br>[Hugging Face](https://huggingface.co/datasets/UMIbenchmark/UMI-Benchmark-v1) | **20,000 sessions** — 9,988 single-arm and 10,012 dual-arm recordings across ten tasks, with scenario metadata. |
 | **FastUMI**<br>[Hugging Face](https://huggingface.co/datasets/IPEC-COMMUNITY/FastUMI-Data) | **10,000 samples** — Original FastUMI release covering 20 tasks. |
 | **FreeTacMan**<br>[Hugging Face](https://huggingface.co/datasets/OpenDriveLab/FreeTacMan) · [ModelScope](https://www.modelscope.cn/datasets/OpenDriveLab/FreeTacMan) | **10,000+ trajectories** — 50 tasks with paired visual and tactile images, tool poses and gripper widths. |
+
+### Competition datasets
+
+**YUBI · [The UMI Arena](https://umi-arena.airoa.io/) (CoRL 2026)** — **17,853.7 h** across five Hugging Face repositories. AIRoA limits access to registered competitors who signed its confidentiality pledge. The terms permit use only for this competition.
+
+Hugging Face · [Part 1](https://huggingface.co/datasets/airoa-org/yubi-corl2026-umi-arena-01-6k6) · [Part 2](https://huggingface.co/datasets/airoa-org/yubi-corl2026-umi-arena-02-2k1) · [Part 3](https://huggingface.co/datasets/airoa-org/yubi-corl2026-umi-arena-03-2k0) · [Part 4](https://huggingface.co/datasets/airoa-org/yubi-corl2026-umi-arena-04-3k9) · [Part 5](https://huggingface.co/datasets/airoa-org/yubi-corl2026-umi-arena-05-3k2)
 
 ### Task datasets and samples
 
