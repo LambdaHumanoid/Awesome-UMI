@@ -71,11 +71,13 @@ Hugging Face · [Part 1](https://huggingface.co/datasets/airoa-org/yubi-corl2026
 
 ### Task datasets and samples
 
+- [VISTA-UMI-5K](https://huggingface.co/datasets/TeleEmbodied/VISTA-UMI-5K) — 5,000 trajectories across 30 tabletop tasks checked for robot replay. [UMI-VQA-8M](https://huggingface.co/datasets/TeleEmbodied/UMI-VQA-8M) provides eight million question–answer pairs for fisheye wrist views.
 - [UMI-Live](https://huggingface.co/datasets/brandonyang/umi-live-dataset) — 3,255 bimanual episodes across three tasks in LeRobot v3 format.
 - [Intelligence Factory UMI Tactile Preview](https://huggingface.co/datasets/Intelligence-Factory/umi-tactile-preview) — 123 handheld demonstrations, including 115 with fingertip tactile readings. The 51 cable insertion episodes pair touch with audio.
 - [Starpilot Mobile UMI](https://huggingface.co/datasets/starpilot-ai/starpilot-mobile-umi-samples) — Three LeRobot examples with raw IMU streams, head and gripper trajectories, camera calibration and clock synchronization.
-- [Annotated UMI Towel Folding](https://huggingface.co/datasets/nishankgite/umi-towel-folding-annotated) — The November 28 release contains 592 trimmed bimanual segments with subtask annotations, split into 557 training and 35 validation segments.
+- [Annotated UMI Towel Folding](https://huggingface.co/datasets/nishankgite/umi-towel-folding-annotated) — The December 8 release adds a collection of 198 training demonstrations alongside 592 earlier annotated segments. The two collections have distinct source IDs.
 - [Orbbec UMI F-3](https://huggingface.co/datasets/Orbbec/UMI-Finger-V1) — Bimanual recordings with head and wrist video, IMU readings, gripper state and sensor calibration files.
+- [UFACTORY Handheld UMI](https://huggingface.co/datasets/UFACTORY/ufactory_umi_dataset) — 53 robot-free demonstrations with 60 Hz fisheye video, Cartesian poses and gripper positions in LeRobot v3.
 - [UFACTORY xArm6 UMI Teleop](https://huggingface.co/datasets/UFACTORY/xarm6_umi_datas) — 52 LeRobot episodes pairing fisheye video with Cartesian pose and gripper commands.
 - [Xense XTac-UMI G1](https://huggingface.co/datasets/Xense/xtac-umi-g1-pick-place-261207) — The December 7, 2026 release contains 100 pick-and-place episodes with stereo head video, two wrist views and four tactile streams.
 - [UMI for Excavators](https://huggingface.co/datasets/amichaelyu/umi-excavator) — Bucket-camera video and IMU recordings from a tabletop excavator. Joint labels are reconstructed and unvalidated. [Code](https://github.com/amichaelyu/excavator-umi) · [Checkpoints](https://huggingface.co/amichaelyu/umi-excavator)
@@ -90,6 +92,7 @@ Hugging Face · [Part 1](https://huggingface.co/datasets/airoa-org/yubi-corl2026
 ## Implementations
 
 - [Official UMI implementation](https://github.com/real-stanford/universal_manipulation_interface) — Process recordings, train a policy, and run it on a robot.
+- [YUBI Go](https://github.com/airoa-org/yubi-go) — Record two YUBI grippers on a Meta Quest 3 or 3S, preview episodes in a browser and export MCAP recordings to LeRobot v2.1.
 - [UFACTORY LeRobot integration](https://github.com/xArm-Developer/lerobot_robot_ufactory) — Teleoperate an xArm6 with a UMI device and record demonstrations using the supplied LeRobot configuration.
 
 ## Tools & Utilities
