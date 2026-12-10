@@ -50,7 +50,7 @@ Sizes refer to released data. Some downloads require signing in and accepting th
 | Dataset | Release size and contents |
 | --- | --- |
 | **Tencent Hy-Embodied-0.5-VLA**<br>[Hugging Face](https://huggingface.co/datasets/tencent/Hy-Embodied-0.5-VLA-Data) · [ModelScope](https://www.modelscope.cn/datasets/Tencent-HunYuan/Hy-Embodied-0.5-VLA-Data) | **2,163 h** — 250,304 bimanual episodes with optical motion capture, head and wrist views, stored in Lance. |
-| **HiFi-UMI-2K**<br>[Hugging Face](https://huggingface.co/datasets/simple-world-lab/HiFi-UMI-2K) · [ModelScope](https://www.modelscope.cn/datasets/simple-world-lab/HiFi-UMI-2K) | **2,000 h** — Six synchronized views, bimanual gripper trajectories and language annotations. |
+| **HiFi-UMI-2K**<br>[Hugging Face](https://huggingface.co/datasets/simple-world-lab/HiFi-UMI-2K) · [ModelScope](https://www.modelscope.cn/datasets/simple-world-lab/HiFi-UMI-2K) | **2,000 h** — Six synchronized views, bimanual gripper trajectories and language annotations. The [Lance conversion](https://huggingface.co/datasets/lance-format/hifi-umi-2k-lance) adds task search and indexes the original videos. |
 | **XenseRobotics TacVerse**<br>[Hugging Face](https://huggingface.co/datasets/TacVerse/TacVerse) · [ModelScope](https://www.modelscope.cn/datasets/XenseRobotics/TacVerse) | **1,400+ h** — 75,000+ bimanual episodes across 150+ tasks with four fingertip tactile streams. |
 | **Daimon-Infinity**<br>[Hugging Face](https://huggingface.co/datasets/daimonrobotics/Daimon-Infinity) · [ModelScope](https://www.modelscope.cn/datasets/daimonrobotics/Daimon-Infinity) | **1,000 h** — First release, mostly DM-DataClaw tactile gripper recordings with a smaller DM-DataDex subset. |
 | **XR-2 UMI & PrimeUMI**<br>[Hugging Face](https://huggingface.co/datasets/challenge-2026/challenge_data/tree/main/official_data/umi_data) | **205 h** — 105 h of UMI and 100 h of PrimeUMI demonstrations in LeRobot v3 format. |
@@ -73,9 +73,10 @@ Hugging Face · [Part 1](https://huggingface.co/datasets/airoa-org/yubi-corl2026
 
 - [VISTA-UMI-5K](https://huggingface.co/datasets/TeleEmbodied/VISTA-UMI-5K) — 5,000 trajectories across 30 tabletop tasks checked for robot replay. [UMI-VQA-8M](https://huggingface.co/datasets/TeleEmbodied/UMI-VQA-8M) provides eight million question–answer pairs for fisheye wrist views.
 - [UMI-Live](https://huggingface.co/datasets/brandonyang/umi-live-dataset) — 3,255 bimanual episodes across three tasks in LeRobot v3 format.
-- [Intelligence Factory UMI Tactile Preview](https://huggingface.co/datasets/Intelligence-Factory/umi-tactile-preview) — 123 handheld demonstrations, including 115 with fingertip tactile readings. The 51 cable insertion episodes pair touch with audio.
+- [Intelligence Factory UMI Tactile Preview](https://huggingface.co/datasets/intelligencefactorylabs/umi-tactile-preview) — 123 demonstrations, 115 with tactile readings. Larger samples require approval for [cable insertion](https://huggingface.co/datasets/intelligencefactorylabs/umi-tactile-cable-insertion) (828 episodes), [pick-and-place](https://huggingface.co/datasets/intelligencefactorylabs/umi-tactile-pick-and-place) (795) and [manipulation primitives](https://huggingface.co/datasets/intelligencefactorylabs/umi-tactile-manipulation-primitives) (557).
 - [Starpilot Mobile UMI](https://huggingface.co/datasets/starpilot-ai/starpilot-mobile-umi-samples) — Three LeRobot examples with raw IMU streams, head and gripper trajectories, camera calibration and clock synchronization.
 - [Annotated UMI Towel Folding](https://huggingface.co/datasets/nishankgite/umi-towel-folding-annotated) — The December 8 release adds a collection of 198 training demonstrations alongside 592 earlier annotated segments. The two collections have distinct source IDs.
+- [Nirvana AI Real2Real Towel Folding](https://huggingface.co/datasets/Nirvana-AI/umi-towel-folding-real2real-axes) — 790 original recordings and 15,044 visual variants that preserve the recorded actions and timestamps while changing surfaces, surroundings or props.
 - [Orbbec UMI F-3](https://huggingface.co/datasets/Orbbec/UMI-Finger-V1) — Bimanual recordings with head and wrist video, IMU readings, gripper state and sensor calibration files.
 - [UFACTORY Handheld UMI](https://huggingface.co/datasets/UFACTORY/ufactory_umi_dataset) — 53 robot-free demonstrations with 60 Hz fisheye video, Cartesian poses and gripper positions in LeRobot v3.
 - [UFACTORY xArm6 UMI Teleop](https://huggingface.co/datasets/UFACTORY/xarm6_umi_datas) — 52 LeRobot episodes pairing fisheye video with Cartesian pose and gripper commands.
@@ -92,6 +93,7 @@ Hugging Face · [Part 1](https://huggingface.co/datasets/airoa-org/yubi-corl2026
 ## Implementations
 
 - [Official UMI implementation](https://github.com/real-stanford/universal_manipulation_interface) — Process recordings, train a policy, and run it on a robot.
+- [NVIDIA UMIverse](https://github.com/NVlabs/GR00T-DataHardwarePrototypes/tree/main/UMIverse_software) — Calibrate and record GEAR UMI and DexUMI demonstrations. The bimanual gripper setup supports iPhone or Vive tracking.
 - [YUBI Go](https://github.com/airoa-org/yubi-go) — Record two YUBI grippers on a Meta Quest 3 or 3S, preview episodes in a browser and export MCAP recordings to LeRobot v2.1.
 - [UFACTORY LeRobot integration](https://github.com/xArm-Developer/lerobot_robot_ufactory) — Teleoperate an xArm6 with a UMI device and record demonstrations using the supplied LeRobot configuration.
 

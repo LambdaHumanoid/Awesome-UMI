@@ -23,6 +23,7 @@
 
 | Work | Research topics | Links |
 | --- | --- | --- |
+| **A Portable Data Collection System with Human Gaze toward Coarse-to-Fine Imitation Learning** (2026) — Aligns gaze and head pose with handheld gripper trajectories from onboard SLAM using a shared AprilTag calibration board. | ![Data Collection]<br>![SLAM] | [Paper](https://arxiv.org/abs/2612.12717) |
 | **ActionCap** (2026) — Trains motion captioners on teleoperation logs and checks their descriptions against recorded actions on 1,000 FastUMI episodes. | ![Data Annotation]<br>![Benchmarking] | [Paper](https://arxiv.org/abs/2612.10647) |
 | **Isaac 0.5** (2026) — Measures how scaling a fixed mix of general, egocentric and handheld UMI video changes the amount of teleoperation data needed to reach a target action loss. | ![Scaling Laws] | [Paper](https://arxiv.org/abs/2612.07098) · [Blog](https://www.perceptron.inc/blog/introducing-isaac-0-5)<br>[Code](https://github.com/perceptron-ai-inc/isaac) · [Weights](https://huggingface.co/PerceptronAI/Isaac-0.5) |
 | **MXI-ReTac** (2026) — Decides when to keep, correct or replan an action sequence and tests the method on four real UMI tasks. | ![Tactile Sensing] | [Paper](https://arxiv.org/abs/2611.37034) |
@@ -153,8 +154,8 @@
 | **HuMI** (2026) — Records pelvis, foot and hand motion for a humanoid to learn tasks such as kneeling and tossing. | ![Whole-Body Control] | [Paper](https://arxiv.org/abs/2602.06643)<br>[Project](https://humanoid-manipulation-interface.github.io/) |
 | **Sunday ACT-1** (2025) — Maps Skill Capture Glove recordings to Memo’s actions and camera views for household tasks. | ![Motion Retargeting] | [Blog](https://www.sunday.ai/blog/no-robot-data) |
 | **EgoMI** (2025) — Retargets synchronized head and hand trajectories and uses visual memory as the viewpoint changes. | ![Active Perception]<br>![Motion Retargeting] | [Paper](https://arxiv.org/abs/2511.00153)<br>[Project](https://egocentric-manipulation-interface.github.io/) |
-| **UMI-on-Air** (2025) — Adapts policies learned from handheld UMI demonstrations to the motion constraints of a flying manipulator. | ![Aerial Manipulation] | [Paper](https://arxiv.org/abs/2510.02614)<br>[Project](https://umi-on-air.github.io/)<br>[Code](https://github.com/LeCAR-Lab/UMI-on-Air) |
-| **UMI on Legs** (2024) — Uses a whole-body controller to track a UMI policy’s end-effector targets on a quadruped. | ![Mobile Manipulation]<br>![Whole-Body Control] | [Paper](https://arxiv.org/abs/2407.10353)<br>[Project](https://umi-on-legs.github.io/)<br>[Code](https://github.com/real-stanford/umi-on-legs) |
+| **UMI-on-Air** (2025) — Adapts policies learned from handheld UMI demonstrations to the motion constraints of a flying manipulator. | ![Aerial Manipulation] | [Paper](https://arxiv.org/abs/2510.02614)<br>[Project](https://umi-on-air.github.io/)<br>[Code](https://github.com/LeCAR-Lab/UMI-on-Air)<br>[Checkpoints](https://huggingface.co/LeCAR-Lab/umi-on-air_checkpoints) |
+| **UMI on Legs** (2024) — Uses a whole-body controller to track a UMI policy’s end-effector targets on a quadruped. | ![Mobile Manipulation]<br>![Whole-Body Control] | [Paper](https://arxiv.org/abs/2407.10353)<br>[Project](https://umi-on-legs.github.io/)<br>[Code](https://github.com/real-stanford/umi-on-legs)<br>[Data](https://real.stanford.edu/umi-on-legs/wbc/data.zip) · [Checkpoints](https://real.stanford.edu/umi-on-legs/wbc/checkpoints.zip) |
 
 ## Pre-UMI Works
 
