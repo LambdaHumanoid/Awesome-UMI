@@ -40,9 +40,11 @@ Compare human demonstrations (top) with robot rollouts (bottom). Images link to 
 - [TriMI](https://trimi-hand.github.io/) — A four-finger interface for direct demonstration, haptic teleoperation and robot execution.
 - [NVIDIA GEAR UMI](https://research.nvidia.com/labs/gear/hardware-prototypes/GEAR_UMI/hardware.html) — Build a two-finger recorder with the parts list, printed components and assembly guide.
 - [NVIDIA GEAR DexUMI](https://research.nvidia.com/labs/gear/hardware-prototypes/GEAR_DexUMI/index.html) — Build and calibrate a wearable interface for dexterous hands.
+- [XHAND1 Pro-U](https://github.com/roboterax/xhand1-pro-u) — RobotEra provides left and right hand models for DexUMI, including URDFs and meshes. Each hand has 16 actuated joints and four coupled joints.
 - [Xense XTac-UMI G1](https://xenserobotics-ai.github.io/xtac-umi-g1-docs/en/) — Set up the handheld grippers and headset, calibrate the sensors and check the recordings. [Robot models](https://github.com/XenseRobotics-AI/xtac-umi-description) cover the handheld and arm-mounted grippers.
 - [Sunday Skill Capture Glove](https://www.sunday.ai/technology) — See how the glove and Memo’s hand share sensing and contact geometry.
 - [Orbbec Robot-Free Data Collection](https://www.orbbec.com/robot-free-data-collection/) — Compare head-mounted, wrist-mounted and handheld recording hardware.
+- [EgoUMI](https://github.com/ravikola02/egoumi) — Build a passive pinch gripper and track one or both grippers using ArUco markers in head-camera video.
 - [SROI V2](https://agroboticsresearch.github.io/sroi_v2/) — Build a parallel gripper with a RealSense D405 for strawberry picking. [CAD and parts](https://github.com/AgRoboticsResearch/sroi_v2_hardware) · [Recorder](https://github.com/AgRoboticsResearch/sroi_rasp_system) · [Processing](https://github.com/AgRoboticsResearch/sroi_dataprocess)
 - [WAKE UMI Gripper](https://wake.inc/blog/wake-umi-gripper-robot-data-collection/) — Vendor overview of the gripper and calibration package. The [sample](https://huggingface.co/datasets/wake-inc/umi-gripper-sample) includes synchronized head and wrist video and original camera files with IMU data.
 
@@ -85,11 +87,14 @@ These datasets track human hands or body motion. Training a robot policy with th
 
 | Dataset | Release size and contents |
 | --- | --- |
+| **NVIDIA Human-1M 100K**<br>[Hugging Face](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K) · [Data bucket](https://huggingface.co/buckets/nvidia/human-1m-100k-oss/tree/release-staging/oss_100k_v1) | **98,198 h** across 545 entries in the [batch index](https://huggingface.co/buckets/nvidia/human-1m-100k-oss/resolve/release-staging/oss_100k_v1/batches.json) — Egocentric video, head poses, 21 keypoints per hand, tracking confidence and timed action descriptions in LeRobot v3. |
 | **Gen-HumanEgo**<br>[Hugging Face](https://huggingface.co/datasets/genrobot2025/Gen-HumanEgo) | **1,847.7 h** — 44,632 episodes with six synchronized views, 21 keypoints per hand, hand meshes, depth and subtask annotations. |
 | **World In Your Hands**<br>[Hugging Face](https://huggingface.co/datasets/tars-robotics/WIYH) | **~1,000 h** — Wearable recordings of human hand manipulation with wrist poses and action annotations across everyday and industrial settings. |
 | **EgoDex**<br>[Apple](https://github.com/apple-aiml-research/ml-egodex#dataset-access-and-download) · [Hugging Face conversion](https://huggingface.co/datasets/griffinlabs/EgoDex-LeRobot-v3.0) | **829 h** — Apple Vision Pro video and 3D hand and finger poses across 194 tabletop tasks. The community LeRobot conversion omits tracking confidence scores. |
 | **Gen-HumanWholeBody**<br>[Hugging Face](https://huggingface.co/datasets/genrobot2025/Gen-HumanWholeBody) | **600 h** — 15,943 recordings with reconstructed whole-body motion, hand tracking and task annotations, including walking and changes in posture. |
 | **Lightwheel EgoPro**<br>[Hugging Face](https://huggingface.co/datasets/LightwheelAI/EgoPro) · [Data bucket](https://huggingface.co/buckets/LightwheelAI/EgoPro) | **29,626 MCAP files** — Synchronized head and wrist views with 3D hand poses. The 5,892 files in `EgoProStandard-body` also include body poses. |
+| **April Glove**<br>[Hugging Face](https://huggingface.co/datasets/aprilrobotics/april-glove) | **52 h** — 44 workplace recordings with head and wrist video and 21 keypoints per hand. Each glove records raw readings from 122 pressure sensors at 120 Hz. Access by request. |
+| **Wuji Glove Demo**<br>[Hugging Face](https://huggingface.co/datasets/LIDAR-GT/wuji-glove-demo) | **87 recordings** — 90,052 RGB-D frames of pipette handling and cap twisting. The [retargeted trajectories](https://huggingface.co/datasets/LIDAR-GT/wuji-glove-demo/tree/main/retargeting/dexagent_vega1u_wuji21_glove_v1) contain 100,123 simulated robot frames. Two recordings use estimated wrist motion. |
 
 ### Competition datasets
 
@@ -100,8 +105,9 @@ These datasets track human hands or body motion. Training a robot policy with th
 
 - [HuMI](https://huggingface.co/collections/Richard-Nai/humi) — 827 demonstrations across five tasks. [Raw recordings](https://huggingface.co/datasets/Richard-Nai/HuMI-Raw-Data) pair wrist videos with gripper, pelvis and foot tracks. The [Zarr release](https://huggingface.co/datasets/Richard-Nai/HuMI-Zarrs) adds G1 joint positions computed by inverse kinematics.
 - [UMI-3D](https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Dataset) — 4,603 demonstrations in three Zarr archives. [Cup arrangement](https://huggingface.co/datasets/ZIMBOT/umi-3d-dataset-cup) (3,528) · [Curtain pulling](https://huggingface.co/datasets/ZIMBOT/umi-3d-dataset-curtain) (743) · [Door opening and cup arrangement](https://huggingface.co/datasets/ZIMBOT/umi-3d-dataset-door-cup) (332). The project links each archive to its policy checkpoint and raw ROS bags.
-- [Beyond Frontier UMI Household](https://huggingface.co/datasets/BeyondFrontier/umi-household) — 11.5 h across 90 sessions with depth, captions and gripper poses relative to the moving head camera. In 11 sessions (1.94 h), each gripper has a full pose in at least 75% of frames.
+- [Beyond Frontier UMI Indoor](https://huggingface.co/datasets/BeyondFrontier/umi-indoor) — 11.5 h across [90 sessions](https://huggingface.co/datasets/BeyondFrontier/umi-indoor/tree/main/index) with depth, captions and gripper poses relative to the moving head camera. In 11 sessions (1.94 h), each gripper has a full pose in at least 75% of frames.
 - [SenseXperience UMI](https://huggingface.co/datasets/ICRA-WBCD/IO-AI-SenseXperience-UMI) — 1,051 demonstrations across 92 tasks with stereo head video, depth, wrist views and tracked gripper poses.
+- [Atisbo UMI demos](https://huggingface.co/datasets/Atisbo-ai/umi-demos) — Three bimanual demonstrations of vacuum packing, nail-tip gluing and T-shirt folding. Each MCAP file pairs wrist video and jaw widths with both gripper poses in a shared world frame. Access by request.
 - [SROI V2](https://agroboticsresearch.github.io/sroi_datasets/) — Strawberry picking with first-person RGB, reconstructed pose and gripper opening at 30 Hz. [Training](https://huggingface.co/datasets/zfff/sroiv2_strawberry_picking_lab_1459_occlusion) (1,459 episodes) · [Validation](https://huggingface.co/datasets/zfff/sroiv2_strawberry_picking_lab_validation) (100).
 - [XRZero-G0-3K](https://huggingface.co/datasets/x-square-robot/XRZero-G0-3K) — 3,693 indexed episodes across 20 tasks. The [file tree](https://huggingface.co/datasets/x-square-robot/XRZero-G0-3K/tree/16f52398cf81ee5d6e50d9491138d27e526d89bf) has all three views for 3,329 episodes. Another 363 lack the `faceImg` video and one lacks `leftImg`. A separate [preview](https://huggingface.co/datasets/x-square-robot/XRZero-G0-Data-Preview-100h) requires approval.
 - [EgoHumanoid](https://huggingface.co/datasets/OpenDriveLab/EgoHumanoid) — One wearable human demonstration and 50 teleoperated G1 episodes for testing the data alignment and training pipeline.
@@ -126,6 +132,7 @@ These datasets track human hands or body motion. Training a robot policy with th
 - [UMI tossing benchmark](https://huggingface.co/datasets/Nirvana-AI/umi-toss-benchmark-v2-results) — 2,300 Isaac Lab evaluation videos with 100 Hz logs of commanded and executed poses, joint torques and contacts. The benchmark code and outcome files are private.
 - [RoboTwin-UMI](https://huggingface.co/datasets/zeyuan0611/RoboTwin-UMI-data) — 1,000 simulated Aloha-AgileX demonstrations across 20 tasks. The [benchmark](https://github.com/ZeYuan06/RoboTwin-UMI) tests transfer to ARX-X5 with the same grippers and fisheye wrist cameras.
 - [Zoellent PhysAct](https://huggingface.co/datasets/Zoellent-AI/Zoellent-PhysAct-UMI-MP4-Parquet-Public) — 19 bimanual samples. All 11 comparable command fields match the same-frame state across 127,711 rows. Coordinate frames, units and training rights remain unverified.
+- [UMI cup pickup pilot](https://huggingface.co/datasets/ASethi04/umi-demos) — One paired recording with a [quality report](https://huggingface.co/datasets/ASethi04/umi-demos/blob/main/quality/collection_review.json) documenting a 3.664 s gap filled by interpolation in one jaw-width stream. Action labels contain only pose changes.
 - [GI Labs UMI calibration recordings](https://huggingface.co/datasets/nerako/mvis-umi-chessboard) — Eight chessboard recordings, five from a right gripper and three from a headset. ROS bags and MCAP files contain images and IMU readings, with separate YAML calibration files.
 - [UMI for Excavators](https://huggingface.co/datasets/amichaelyu/umi-excavator) — Bucket-camera video and IMU recordings from a tabletop excavator. Joint labels are reconstructed and unvalidated. [Code](https://github.com/amichaelyu/excavator-umi) · [Checkpoints](https://huggingface.co/amichaelyu/umi-excavator)
 
@@ -159,10 +166,12 @@ These datasets track human hands or body motion. Training a robot policy with th
 - [TRumi](https://github.com/TrossenRobotics/trumi) — Process single or paired GoPro recordings into end-effector poses, jaw widths and images. Export Zarr or include raw IMU samples in MCAP.
 - [Linkerbot UMI-Dex](https://github.com/linker-bot/umi-dex) — Record stereo video, IMU and hand controller data in ROS bags. Match joint angles and color frames to each ORB-SLAM3 pose.
 - [UMI-101](https://github.com/walterjansma/umi-101) — Turn monocular wrist video from a handheld SO-101 gripper into LeRobot demonstrations. An AprilTag sheet supplies metric scale and a [pretrained model](https://huggingface.co/wlter/umi-101-gripper-width) estimates jaw width.
+- [SO-101 UMI](https://github.com/CodCodingCode/so101-umi) — Convert handheld demonstrations into joint trajectories for the SO-101. A [gripper controller](https://github.com/CodCodingCode/so101-umi/tree/main/grip) commands extra closure when the jaws stop moving to maintain a grasp.
 - [NVIDIA UMIverse](https://github.com/NVlabs/GR00T-DataHardwarePrototypes/tree/main/UMIverse_software) — Calibrate and record GEAR UMI and DexUMI demonstrations. The bimanual gripper setup supports iPhone or Vive tracking.
 - [YUBI Go](https://github.com/airoa-org/yubi-go) — Record two YUBI grippers on a Meta Quest 3 or 3S, preview episodes in a browser and export MCAP recordings to LeRobot v2.1.
 - [Xense LeRobot](https://github.com/XenseRobotics-AI/xense-taccap-lerobot) — Record one or two XTac-UMI G1 grippers with Pico tracking, wrist video and tactile images. The [gripper SDK](https://github.com/XenseRobotics-AI/taccap-gripper) provides C++ and Python interfaces.
 - [UFACTORY LeRobot integration](https://github.com/xArm-Developer/lerobot_robot_ufactory) — Teleoperate an xArm6 with a UMI device and record demonstrations using the supplied LeRobot configuration.
+- [VTAM](https://github.com/andnet-deboer/VTAM) — Synchronize gripper video, robot state and eFlesh tactile readings during Stretch 3 teleoperation. [Project](https://andnet-deboer.github.io/projects/VTAM/) · [Coffee task](https://huggingface.co/datasets/andnetdeboer/vtam_start_coffee) (41 episodes at 10 Hz).
 - [Solarian UMI](https://github.com/solarian-dev/solarian-umi) — Train and run diffusion policies in Solarian with optional bounding boxes or object masks as targets.
 
 ## Tools & Utilities
@@ -170,6 +179,7 @@ These datasets track human hands or body motion. Training a robot policy with th
 - [UMI SLAM pipeline](https://github.com/real-stanford/universal_manipulation_interface/tree/main/scripts_slam_pipeline) — Calibrate cameras, recover gripper trajectories, and build replay buffers.
 - [ORB-SLAM3 for UMI](https://github.com/cheng-chi/ORB_SLAM3) — The SLAM fork used by the reference pipeline.
 - [Specialist](https://github.com/specialist-ai/specialist) — Fuse dual-fisheye video, IMU measurements and AprilTag observations into metric gripper trajectories.
+- [Insta360 X3 UMI pipeline](https://github.com/lakers38/umi-data-pipeline) — Estimate pose from fisheye video and IMU readings with OpenVINS, recover jaw width from markers and export synchronized LeRobot or Zarr data.
 - [RoboCheck](https://github.com/wangshilei23/RoboCheck) — Check handheld recordings for position jumps, gripper range violations and drift against a reference trajectory.
 - [TeleUMI to LeRobot](https://github.com/DDDB479/embodied-data-intelligence-processing-platform/blob/main/tools/umi_convert.py) — Align VIVE poses and gripper openings to RGB timestamps. The converter uses the next recorded state as the action and repeats the final state at the end.
 - [Wrist tracking on a handheld UMI rig](https://github.com/cnpcshangbo/wrist-20mm-mobile-rig) — Reconstruct wrist motion across gaps in visual tracking and compare fixed and adaptive IMU weights on Starpilot recordings.
@@ -180,6 +190,7 @@ These datasets track human hands or body motion. Training a robot policy with th
 - [Train a diffusion policy](https://github.com/real-stanford/universal_manipulation_interface#training-diffusion-policy) — Run training on a single GPU or multiple GPUs.
 - [Deploy on a robot](https://github.com/real-stanford/universal_manipulation_interface#-real-world-deployment) — Set up a robot and reproduce the cup arrangement task.
 - [Training with UMI data in LeRobot](https://huggingface.co/blog/zfff/umi-lerobot) — Prepare UMI demonstrations and train policies with LeRobot.
+- [Tracking a handheld gripper with the DS80](https://en.xvisiotech.com/CompanyNews/ds80-6dof-pose-tracking-robot-learning) — Xvisio describes how Eucalyptus and Koala track tool poses and how to check alignment with video and gripper state at contact and release.
 - [UMI Pipeline and Residual SLAM](https://dzhange.github.io/projects/umi-capture) — A developer’s account of recovering gripper trajectories and correcting tracking errors.
 
 ### Related reading
@@ -192,6 +203,7 @@ These datasets track human hands or body motion. Training a robot policy with th
 - [Dyna-2](https://www.dyna.co/dyna-2) — Measures scaling on held-out human video and transfer to robots with parallel jaws and dexterous hands.
 - [Generalist GEN-1](https://generalistai.com/blog/gen-1) — Tests how a model pretrained on wearable human data transfers to robot skills with limited robot data.
 - [Generalist GEN-0](https://generalistai.com/blog/gen-0) — Describes how Generalist compares data collection strategies during large-scale pretraining.
+- [DexForce](https://arxiv.org/abs/2501.10356) — Uses contact forces measured during hand-guided demonstrations to shift fingertip position targets for an impedance controller. [Project](https://clairelc.github.io/dexforce.github.io/)
 - [ForceMimic](https://arxiv.org/abs/2410.07554) — Records tool motion and contact forces for hybrid force and position control in vegetable peeling.
 
 ## Credits
